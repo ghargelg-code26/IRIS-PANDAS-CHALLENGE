@@ -1,0 +1,5 @@
+hypothesis,type,rmse,r2,accuracy,roc_auc
+Heart_Attack_Risk_Percentage,regression,6.1097015085026865,0.7968210603102619,,
+Mortality_Risk_Percentage,regression,5.509833721266006,0.7738129455725328,,
+low_med_adherence,classification,,,0.5135,0.5280743167212624
+multi_comorb,classification,,,1.0,1.0
